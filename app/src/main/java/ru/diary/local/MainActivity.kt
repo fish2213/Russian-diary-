@@ -137,9 +137,9 @@ fun DiaryApp(context: Context) {
                     1 -> GradesScreen(grades, gradeView, { gradeView = it }, { editIndex = it }, { showAdd = true }, avg)
                     2 -> HomeworkScreen(done, { saveDone(it) })
                     3 -> SchoolScreen(grades, avg)
-                    else -> ProfileScreen({ tab = 5 }, { tab = 6 }, avg)
                     5 -> SettingsScreen(compact, { compact = it }, dark, { dark = it }, accent, { accent = it })
                     6 -> MyDataScreen()
+                      else -> ProfileScreen({ tab = 5 }, { tab = 6 }, avg)
                 }
                 if (tab <= 4) BottomBar(tab, { tab = it }, accentColor)
                 else Spacer(Modifier.height(8.dp))
